@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas>=2.2
+numpy>=1.26
+xlsxwriter>=3.2       # fast .xlsx export
+openpyxl>=3.1         # .xlsx reading fallback
+python-calamine>=0.2  # much faster .xlsx/.xls reading (used automatically when installed)
+xlrd>=2.0.1           # legacy .xls fallback
